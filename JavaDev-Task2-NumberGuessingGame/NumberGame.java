@@ -9,19 +9,19 @@ public class NumberGame {
         int guess = 0;
         int attempts = 0;
 
-        System.out.println("Welcome! Nenu 1-100 lo oka number anukunnanu. Guess cheyyi!");
+        System.out.println("Welcome! I have selected a number between 1 and 100. Guess it!");
 
         while (guess != number) {
-            System.out.print("Nee guess enti? ");
+            System.out.print("Enter your guess: ");
             guess = sc.nextInt();
             attempts++;
 
             if (guess < number) {
-                System.out.println("Konchem thakkuva cheppav, ekkuva try cheyyi!");
+                System.out.println("Too low! Try a higher number.");
             } else if (guess > number) {
-                System.out.println("Konchem ekkuva cheppav, thakkuva try cheyyi!");
-            } else {
-                System.out.println("Super! " + attempts + " attempts lo correct guess chesav!");
+                System.out.println("Too high! Try a lower number.");
+            } else { 
+                System.out.println("Correct! You guessed the number");
             }
         }
         sc.close();
